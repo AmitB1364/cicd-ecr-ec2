@@ -2,7 +2,7 @@
 set -euo pipefail
 
 AWS_REGION="ap-south-1"
-ECR_REPO="<account-id>.dkr.ecr.ap-south-1.amazonaws.com/my-web-app"
+ECR_REPO="931033176841.dkr.ecr.ap-south-1.amazonaws.com/my-web-app"
 IMAGE_URI="${ECR_REPO}:latest"
 CONTAINER_NAME="my-web-app"
 
