@@ -6,6 +6,6 @@ files:
 overwrite: true
 hooks:
   ApplicationStart:
-    - location: /opt/app/scripts/deploy_container.sh
+    - location: scripts/deploy_container.sh
       timeout: 300
       runas: root
