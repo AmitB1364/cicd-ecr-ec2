@@ -11,7 +11,7 @@ aws ecr get-login-password --region "$AWS_REGION" | docker login --username AWS 
 docker pull "$IMAGE_URI"
 
 # 2. Pull the latest image
-docker pull "$ECR_URI"
+docker pull "$IMAGE_URI"
 
 # 3. Stop and remove previous container if running
 if docker ps -a --format '{{.Names}}' | grep -Eq "^${CONTAINER_NAME}\$"; then
