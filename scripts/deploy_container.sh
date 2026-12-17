@@ -2,9 +2,9 @@
 set -euo pipefail
 
 AWS_REGION="ap-south-1"
-ECR_REPO="931033176841.dkr.ecr.ap-south-1.amazonaws.com/my-web-app"
+ECR_REPO="931033176841.dkr.ecr.ap-south-1.amazonaws.com/cicd-ecr-ec2"
 IMAGE_URI="${ECR_REPO}:latest"
-CONTAINER_NAME="my-web-app"
+CONTAINER_NAME="cicd-ecr-ec2"
 
 # 1. Authenticate Docker to Amazon ECR using EC2 instance role
 aws ecr get-login-password --region "$AWS_REGION" | docker login --username AWS --password-stdin "${ECR_REPO%%/*}"
